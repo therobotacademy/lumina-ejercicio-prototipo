@@ -1,0 +1,16 @@
+name: Mi entregable
+icon: package
+color: teal
+order: 3
+sort: modified:desc
+filters:
+  any:
+    - field: type
+      op: equals
+      value: Requisito
+    - field: type
+      op: equals
+      value: Decisión
+    - field: type
+      op: equals
+      value: Entregable

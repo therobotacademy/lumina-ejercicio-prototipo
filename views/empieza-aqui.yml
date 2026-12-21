@@ -1,0 +1,13 @@
+name: Empieza aquí
+icon: footprints
+color: blue
+order: 0
+sort: property:orden:asc
+filters:
+  any:
+    - field: type
+      op: equals
+      value: Paso
+    - field: type
+      op: equals
+      value: Ejercicio

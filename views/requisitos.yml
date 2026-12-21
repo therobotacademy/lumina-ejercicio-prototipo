@@ -1,0 +1,10 @@
+name: Requisitos
+icon: list-checks
+color: green
+order: 2
+sort: property:codigo:asc
+filters:
+  all:
+    - field: type
+      op: equals
+      value: Requisito

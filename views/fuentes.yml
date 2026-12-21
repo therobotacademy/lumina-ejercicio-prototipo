@@ -1,0 +1,10 @@
+name: Fuentes
+icon: file-text
+color: gray
+order: 1
+sort: title:asc
+filters:
+  all:
+    - field: type
+      op: equals
+      value: Fuente
