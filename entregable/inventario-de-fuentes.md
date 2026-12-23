@@ -1,6 +1,6 @@
 ---
 type: Entregable
-estado: en curso
+estado: hecho
 ---
 # Inventario de fuentes
 

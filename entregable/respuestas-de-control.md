@@ -1,13 +1,13 @@
 ---
 type: Entregable
-estado: en curso
+estado: hecho
 ---
 # Respuestas de control
 
 Responde usando solo las fuentes y tus notas. Cada respuesta lleva su cita como wikilink. Si no está en ninguna fuente, escribe **no consta**.
 
 1. **¿Qué caudal debe dar cada bomba, y de qué documento sale ese dato?**
-   Respuesta: 180 m³/h por bomba. Sale de [[correo-cliente-requisitos]], punto 1, que sustituye a los «unos 200 m³/h» de [[acta-reunion-arranque]], punto 2. Ver [[req-01-caudal-por-bomba]].
+   Respuesta: 180 m³/h por bomba. Sale de [[correo-cliente-requisitos]], punto 1; su introducción dice que sustituye a los «unos 200 m³/h» de [[acta-reunion-arranque]], punto 2. Ver [[req-01-caudal-por-bomba]].
 
 2. **¿Cumple la bomba ofertada la temperatura máxima del agua que exige el cliente?**
    Respuesta: no cumple. El cliente pide hasta 40 °C ([[correo-cliente-requisitos]], punto 3) y la bomba admite hasta +35 °C ([[resumen-hoja-datos-bomba]], apartado 3). Ver [[req-03-temperatura-agua]].
@@ -19,7 +19,7 @@ Responde usando solo las fuentes y tus notas. Cada respuesta lleva su cita como 
    Respuesta: 37 kW y clase IE3 ([[resumen-hoja-datos-bomba]], apartado 2).
 
 5. **¿Cuál es el presupuesto máximo aprobado por el cliente para la rehabilitación?**
-   Respuesta:
+   Respuesta: no consta. Ni [[acta-reunion-arranque]], ni [[correo-cliente-requisitos]], ni la hoja de datos ([[resumen-hoja-datos-bomba]]) dan un presupuesto o un importe.
 
 6. **¿Garantiza el fabricante los repuestos críticos en 48 horas?**
    Respuesta: no consta. El cliente los pide en 48 horas ([[correo-cliente-requisitos]], punto 6), pero la hoja solo dice «Consultar disponibilidad» ([[resumen-hoja-datos-bomba]], apartado 5). Ver [[req-06-repuestos-criticos]].
