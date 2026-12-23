@@ -42,6 +42,7 @@ Hidrotec Demo S.L. oferta la bomba VX-150/4 para la EB-07 (oferta HD-2026-0317, 
 1. ¿Puede ofertar una bomba válida para agua a 40 °C y con 80 dB(A) como máximo a 1 m? ([[req-03-temperatura-agua]], [[req-04-nivel-de-ruido]])
 2. ¿Garantiza el cierre mecánico y los rodamientos en 48 horas? ([[req-06-repuestos-criticos]])
 3. ¿Puede acortar la entrega de 8 semanas? ([[req-07-plazo-de-obra]])
+4. ¿Incluye la oferta las dos bombas de la configuración 1+1? La hoja de datos no dice cuántas. ([[acta-reunion-arranque]], punto 1; [[resumen-hoja-datos-bomba]])
 
 **Al Consorcio de Aguas del Valle Norte:**
 
